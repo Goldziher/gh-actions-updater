@@ -2,9 +2,9 @@
 # Refresh it with `ai-rulez lock`; `ai-rulez generate --locked` fails when it is stale.
 
 version = 1
-ai_rulez_version = '5.9.8'
+ai_rulez_version = '5.18.0'
 scope = 'all'
-tree = 'sha256:d6d4015e1076a6d09c756a86da16ded884f42e29398670242921b9e46d9d99f1'
+tree = 'sha256:ac84a1d92253bcc4c489230ac2dba1d0c1fd45f751890fa5f34a3002dcdfe818'
 
 [[served]]
 name = 'build'
@@ -154,7 +154,7 @@ digest = 'sha256:b88ff009dcef3082c2e07a5287826c282738a1b25114da97c8cdda573c59f06
 kind = 'context'
 id = 'development-setup'
 path = 'context/development-setup.md'
-digest = 'sha256:c2122ba65829846b00c2bcffe2f68462581672b34825ff44ebcbdc5489da5349'
+digest = 'sha256:f7b96b0e4f05166694e06d0d96b4ac5c2da0696b77d89355f6c6d50149393f5d'
 
 [[item]]
 kind = 'context'
